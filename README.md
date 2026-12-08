@@ -17,8 +17,8 @@
 </div>
 
 <h1 align="center">hey, i'm yash 👋</h1>
-<h3 align="center">core contributor @Stratium · building DeFi infra on Hyperliquid</h3>
-<h5 align="center">i'm building protocol-level infrastructure across Hyperliquid, Ethereum, ICP, Sui, and Polkadot. not a dApp guy. i care about what's underneath — staking mechanics, oracle security, cross-chain state, incentive design. i do early-stage startups, fast shipping, and hard problems. </h5>
+<h3 align="center">protocol engineer & Core contributor @Stratium · building DeFi infra on Hyperliquid</h3>
+<h5 align="center">i'm building protocol-level infrastructure across Hyperliquid, Ethereum and Polkadot. not a dApp guy. i care about what's underneath — staking mechanics, oracle security, cross-chain state, incentive design. i do early-stage startups, fast shipping, and hard problems. </h5>
 
 - 📫 How to reach me **yashj8858@gmail.com**
 
@@ -75,7 +75,7 @@
 </div>
 
 ## 🏆 highlights
- 
+ - HYPE staking vault (srHYPE) at Stratium Audit by [Halborn audit](https://www.halborn.com/audits/horizonx/stratium-hype-staking-vault-fe466a)
 - **Polkadot Blockchain Academy — Bali cohort** · month-long protocol-level program, builders from 30+ countries
 - hackathon wins across Polkadot, Uniswap, and more
 - Attended Uniswap Hook Incubator
